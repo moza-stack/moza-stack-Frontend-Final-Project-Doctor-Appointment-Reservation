@@ -1,0 +1,73 @@
+{
+  "hash": "fe1e6a20",
+  "configHash": "ea563ad9",
+  "lockfileHash": "e9b54d0e",
+  "browserHash": "f7bec8a1",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "0db43ef9",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "de745a1a",
+      "needsInterop": false
+    },
+    "@angular/platform-server": {
+      "src": "../../../../../../node_modules/@angular/platform-server/fesm2022/platform-server.mjs",
+      "file": "@angular_platform-server.js",
+      "fileHash": "01d435f2",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "71fd39d6",
+      "needsInterop": false
+    },
+    "@angular/ssr": {
+      "src": "../../../../../../node_modules/@angular/ssr/fesm2022/ssr.mjs",
+      "file": "@angular_ssr.js",
+      "fileHash": "8927dbea",
+      "needsInterop": false
+    },
+    "@angular/ssr/node": {
+      "src": "../../../../../../node_modules/@angular/ssr/fesm2022/node.mjs",
+      "file": "@angular_ssr_node.js",
+      "fileHash": "3b46973d",
+      "needsInterop": false
+    },
+    "express": {
+      "src": "../../../../../../node_modules/express/index.js",
+      "file": "express.js",
+      "fileHash": "36d7ec1e",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-USDRDJBY": {
+      "file": "chunk-USDRDJBY.js"
+    },
+    "chunk-QX2GMBOI": {
+      "file": "chunk-QX2GMBOI.js"
+    },
+    "chunk-4JTXDHUP": {
+      "file": "chunk-4JTXDHUP.js"
+    },
+    "chunk-QG6BU7VF": {
+      "file": "chunk-QG6BU7VF.js"
+    },
+    "chunk-K5HHNXBK": {
+      "file": "chunk-K5HHNXBK.js"
+    },
+    "xhr2-TXIMV6CV": {
+      "file": "xhr2-TXIMV6CV.js"
+    },
+    "chunk-YHCV7DAQ": {
+      "file": "chunk-YHCV7DAQ.js"
+    }
+  }
+}
